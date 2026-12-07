@@ -1,10 +1,12 @@
-# Make.com Customer Feedback Automation Tutorial
+# Make.com Automation Tutorials
 
-A standalone interactive web tutorial for a customer-feedback automation classroom assignment.
+A standalone interactive web app with two tabs: Order Fulfillment Automation (live demo) and Customer Feedback Automation (in-class assignment).
 
 ## Features
 
-- 13-step guided walkthrough (Google Forms, Google Sheets, Make.com, Gmail)
+- Two 13-step guided walkthroughs with independent progress
+- Live demo: digital, physical and high-value order routing, copyable test rows, cell mapping troubleshooting
+- Assignment: Google Forms, Google Sheets, Make.com and Gmail
 - Route filters for Positive (4–5), Neutral (3), and Negative (1–2) feedback
 - Copyable configuration examples, email templates, and spreadsheet headers
 - Interactive route simulator and test cases
