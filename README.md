@@ -6,7 +6,7 @@ A standalone interactive web app with two tabs: Order Fulfillment Automation (li
 
 - Two 13-step guided walkthroughs with independent progress
 - Live demo: digital, physical and high-value order routing, copyable test rows, cell mapping troubleshooting
-- Assignment: Google Forms, Google Sheets, Make.com and Gmail
+- Assignment: Google Forms records submissions in Form Responses 1; Google Sheets Watch New Rows triggers Make, with classified results written to Feedback Tracking.
 - Route filters for Positive (4–5), Neutral (3), and Negative (1–2) feedback
 - Copyable configuration examples, email templates, and spreadsheet headers
 - Interactive route simulator and test cases
